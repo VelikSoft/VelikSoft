@@ -6,9 +6,9 @@
 
 | Приложение | Платформы | Ссылки |
 | :--- | :--- | :--- |
-| **Translator Phone** | Android, iPhone | [Скачать](https://github.com/Tooman54/translator-phone-releases#readme) · [Сайт](https://translatorphone.net/) |
-| **TiziGo VPN** | Android, Windows, macOS | [Скачать](https://github.com/Tooman54/tizigo-releases#readme) · [Сайт](https://tizigo.app/) |
-| **Postterra** | Android, Windows, macOS | [Скачать](https://postterra.net/download) · [Установщики на GitHub](https://github.com/Tooman54/postterra-downloads#readme) · [Сайт](https://postterra.net/) |
+| **Translator Phone** | Android, iPhone | [Скачать](https://github.com/VelikSoft/translator-phone-releases#readme) · [Сайт](https://translatorphone.net/) |
+| **TiziGo VPN** | Android, Windows, macOS | [Скачать](https://github.com/VelikSoft/tizigo-releases#readme) · [Сайт](https://tizigo.app/) |
+| **Postterra** | Android, Windows, macOS | [Скачать](https://postterra.net/download) · [Установщики на GitHub](https://github.com/VelikSoft/postterra-downloads#readme) · [Сайт](https://postterra.net/) |
 
 ## Другие проекты
 
